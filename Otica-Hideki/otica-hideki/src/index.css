@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  @apply font-sans text-otica-gray-dark antialiased;
+}
+
+
+.red-dot {
+  @apply relative pl-4 text-xs font-semibold uppercase tracking-wider text-otica-red;
+}
+.red-dot::before {
+  content: '';
+  @apply absolute left-0 top-1/2 h-2 w-2 -translate-y-1/2 rounded-full bg-otica-red;
+}

@@ -1,0 +1,14 @@
+# Ignorar arquivos python
+
+(back-end)
+venv/
+__pycache__/
+instance/
+.env
+
+#ignorar arquivos do node
+node_modules/
+dist/
+build/
+.DS_Store
+
